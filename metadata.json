@@ -1,0 +1,6 @@
+{
+  "name": "AuditDesk — Foundation Website Analysis",
+  "description": "Annotate website screenshots, document UX and design improvements for InAmigos Foundation, and compile Word or PDF audit reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
